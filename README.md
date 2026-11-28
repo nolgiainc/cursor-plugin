@@ -78,3 +78,5 @@ Video renders take a few minutes; `/nolgia` keeps checking the job and hands you
 ## License
 
 MIT, see [LICENSE](./LICENSE).
+
+<!-- scratch -->
